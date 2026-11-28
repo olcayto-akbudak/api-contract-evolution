@@ -1,5 +1,7 @@
 # Yönlü API Sözleşmesi Analizi
 
+[![Verify](https://github.com/olcayto-akbudak/api-contract-evolution/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/api-contract-evolution/actions/workflows/ci.yml)
+
 **Depo adı:** `api-contract-evolution` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 API sürüm değişikliğinin mevcut istemci isteklerini veya yanıt beklentilerini kırmasını önceden görmek.
@@ -61,3 +63,9 @@ Kendi hesabınıza taşırken `olcayto-akbudak` alanını değiştirin. Hesap bi
 ## Depo yerleşimi
 
 GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI girişini içerir. `test_core.py` doğrudan bu modülü test eder. Belgeler ve örnek veriler aynı kökte yer alır.
+
+## İlgili çalışmalar
+
+- [Retry fırtınası simülatörü](https://github.com/olcayto-akbudak/retry-storm-simulator)
+- [Fatura gönderiminde toparlanma](https://github.com/olcayto-akbudak/invoice-outbox-recovery)
+- [CDC ve SCD2 veri ambarı](https://github.com/olcayto-akbudak/cdc-scd2-warehouse)
